@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taniti</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="banner">
+      <img src="images/Taniti_Logo.png" alt="Taniti Logo" class="logo" />
+      <h1 class="welcome">Welcome To Taniti</h1>
+    </div>
+    <div class="nav">
+      <nav>
+        <a href="index.html">Home</a>&emsp;|&emsp;
+        <a href="attractions.html">Attractions & Excursions</a>&emsp;|&emsp;
+        <a href="lodging.html">Lodging</a>&emsp;|&emsp;
+        <a href="transportation.html">Transportation</a>&emsp;|&emsp;
+        <a href="food.html">Food</a>&emsp;|&emsp; Book Stay
+      </nav>
+    </div>
+    <div class="bookContain">
+      <h1>Book Your Taniti Trip!</h1>
+      <form action="">
+        <label for="number"
+          >How many travelers?&emsp;
+          <input type="number" />
+        </label>
+        <label for="length">
+          How long will you be visiting?<br />
+          &emsp;Arival:
+          <input
+            type="date"
+            name="arrive"
+            id="arrive"
+            style="margin-bottom: 6px"
+          />
+          <br />&emsp;Departure:
+          <input type="date" name="depart" id="depart" />
+        </label>
+        <label for="numbPeople">
+          How many people?&emsp;
+          <input type="number" />
+        </label>
+        <label for="lodging">
+          What lodging would you like?&emsp;
+          <select name="lodging" id="lodging">
+            <option value="hotel-1">Hotel 1</option>
+            <option value="hotel-2">Hotel 2</option>
+            <option value="bNb">Bed and Breakfst</option>
+            <option value="resort">Fancy Resort</option>
+          </select>
+        </label>
+        Do you want to book any activities?&emsp;
+        <label for="snorkel">
+          <input type="checkbox" name="snorkeling" id="snorkel" /> Snorkeling
+        </label>
+        <label for="hangglide">
+          <input type="checkbox" name="hangglide" id="glide" /> Hang gliding
+        </label>
+        <label for="volcano">
+          <input type="checkbox" name="volcano" id="volcano" /> Volcano Visit
+        </label>
+        <label for="o1">
+          <input type="checkbox" name="other1" id="o1" /> Other Option 1
+        </label>
+        <label for="o2">
+          <input type="checkbox" name="other2" id="o2" /> Other Option 2
+        </label>
+      </form>
+      <button
+        style="padding: 6px; font-size: large; font-weight: bold"
+        onclick="btnClick()"
+      >
+        Book Trip
+      </button>
+    </div>
+    <script>
+      function btnClick() {
+        alert("You booked your trip!");
+      }
+    </script>
+  </body>
+</html>

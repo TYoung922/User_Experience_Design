@@ -46,4 +46,58 @@ a:hover {
   height: 200px;
   object-fit: cover;
   object-position: center;
+  display: block;
+}
+
+.statues {
+  object-position: 50% 70%;
+}
+
+.hut {
+  object-position: 50% 75%;
+}
+
+.food {
+  object-position: 50% 65%;
+}
+
+.bookNow {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 400%;
+  -webkit-text-stroke: 4px white;
+  paint-order: stroke fill;
+}
+
+.info {
+  color: var(--color-secondary);
+  padding: 3%;
+}
+
+.bookContain {
+  margin-left: auto;
+  margin-right: auto;
+  background-color: var(--color-secondary);
+  color: var(--color-primary-dark);
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: baseline;
+  width: 30%;
+  margin-top: 4%;
+  margin-bottom: 4%;
+  gap: 18px;
+  padding-bottom: 1%;
+  padding-top: 1%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  justify-content: center;
+  gap: 15px;
 }
