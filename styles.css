@@ -39,6 +39,7 @@ a:hover {
 
 .book-banner {
   margin: 3%;
+  position: relative;
 }
 
 .book-img {
@@ -47,6 +48,16 @@ a:hover {
   object-fit: cover;
   object-position: center;
   display: block;
+}
+
+.bookNow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 400%;
+  -webkit-text-stroke: 4px white;
+  paint-order: stroke fill;
 }
 
 .statues {
@@ -90,8 +101,8 @@ a:hover {
   margin-top: 4%;
   margin-bottom: 4%;
   gap: 18px;
-  padding-bottom: 1%;
-  padding-top: 1%;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
 form {
