@@ -24,30 +24,21 @@
       <h1>Book Your Taniti Trip!</h1>
       <form action="">
         <label for="number"
-          >How many travelers?&emsp;
-          <input type="number" />
+          >How many travelers?<span style="color: red">*</span> &emsp;
+          <input type="number" id="numTravelers" />
         </label>
         <label for="length">
-          How long will you be visiting?<br />
-          &emsp;Arival:
-          <input
-            type="date"
-            name="arrive"
-            id="arrive"
-            style="margin-bottom: 6px"
-          />
-          <br />&emsp;Departure:
-          <input type="date" name="depart" id="depart" />
-        </label>
-        <label for="numbPeople">
-          How many people?&emsp;
-          <input type="number" />
+          How long will you be visiting in days?<span style="color: red"
+            >*</span
+          >
+          <input type="number" name="length" id="numDays" />
         </label>
         <label for="lodging">
-          What lodging would you like?&emsp;
+          What lodging would you like?<span style="color: red">*</span>&emsp;
           <select name="lodging" id="lodging">
-            <option value="hotel-1">Hotel 1</option>
-            <option value="hotel-2">Hotel 2</option>
+            <option value=""></option>
+            <option value="hostel">Hostel</option>
+            <option value="hotel">Family Hotel</option>
             <option value="bNb">Bed and Breakfst</option>
             <option value="resort">Fancy Resort</option>
           </select>
@@ -76,10 +67,6 @@
         Book Trip
       </button>
     </div>
-    <script>
-      function btnClick() {
-        alert("You booked your trip!");
-      }
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>
